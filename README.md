@@ -1,1 +1,1 @@
-this is a tutorial on how to use git and github and antigravity
+this is a tutorial on how to use antigravity to finish your website then deploy it to cloudflare edge servers
